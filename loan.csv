@@ -1,0 +1,13 @@
+Name,Gender,ApplicantIncome,LoanAmount,Credit_History,Loan_Status
+Bruce,Male,5000,100,1,1
+Clark,Male,6000,120,1,1
+Rose,Female,4500,90,1,1
+Barry,Male,3000,70,0,0
+Arthur,Male,7000,150,1,1
+Diana,Female,6500,130,1,1
+Peter,Male,2800,60,0,0
+Tony,Male,8000,180,1,1
+Natasha,Female,5500,110,1,1
+Steve,Male,3500,80,0,0
+Wanda,Female,6200,125,1,1
+Logan,Male,3200,75,0,0
